@@ -1,0 +1,205 @@
+[
+  {
+    "slug": "website-development",
+    "nav_label": "Website Development",
+    "title": "Custom Website Development in Srinagar & Kashmir | Duno",
+    "meta_description": "Professional corporate websites, CMS business platforms, interactive websites, and technical SEO engineered in Srinagar, Kashmir by Duno.",
+    "seo_heading": "Custom Website Development in Kashmir",
+    "h1_line_1": "Custom websites",
+    "h1_line_2": "engineered in",
+    "h1_em": "Kashmir.",
+    "eyebrow": "Service · Website Development in Srinagar",
+    "lead": "Duno designs and builds fast, mobile-first business websites, corporate platforms, and content-managed portals tailored for organizations in Srinagar, across Kashmir Valley, and beyond.",
+    "image": "duno-pw-climate-corporate-website-kashmir.webp",
+    "alt": "Custom business website development portfolio by Duno in Srinagar including PW Climate",
+    "service_need": "Custom Website",
+    "related_projects": ["pw-climate", "frontier-mashaal", "driyum"],
+    "overview": "A slow theme website weakens buyer trust on the first tap. We build bespoke frontends backed by Laravel and modern web standards so your corporate site loads rapidly, ranks cleanly in search engines, and funnels visitors directly into genuine enquiries.",
+    "capabilities": [
+      "Corporate and SME business websites with bespoke responsive design systems",
+      "Clean server-rendered Laravel Blade architectures for strong crawlability & SEO",
+      "Custom CMS modules for products, galleries, service catalogs, and case studies",
+      "Editorial media websites and Progressive Web Apps (PWA)",
+      "Technical SEO setup: canonical URLs, JSON-LD schema, WebP imagery, and XML sitemaps",
+      "Website redesign, speed optimization, and ongoing technical maintenance"
+    ],
+    "faqs": [
+      {
+        "q": "How does Duno handle website development in Srinagar and Kashmir?",
+        "a": "We scope your business objectives and required pages directly with our engineering leads, design a custom layout instead of reselling stock themes, and build cleanly on Laravel with fast mobile performance and structured SEO."
+      },
+      {
+        "q": "How much does a custom business website cost in Kashmir?",
+        "a": "Website investment depends on page count, custom UI/animation scope, CMS requirements, and integrations like online booking or payment gateways. Request a project quotation to receive a transparent milestone breakdown."
+      },
+      {
+        "q": "Do you redesign slow existing websites?",
+        "a": "Yes. We audit layout bloat, bloated plugin scripts, broken SEO metadata, and mobile performance bottlenecks, then migrate or rebuild onto a clean, maintainable codebase."
+      }
+    ]
+  },
+  {
+    "slug": "software-development",
+    "nav_label": "Software Development",
+    "title": "Custom Software, CRM & ERP Development in Kashmir | Duno",
+    "meta_description": "Custom business management software, hotel PMS consoles, CRM systems, billing modules, and ERP software built in Srinagar, Kashmir by Duno.",
+    "seo_heading": "Custom Software Development in Kashmir",
+    "h1_line_1": "Custom software",
+    "h1_line_2": "built around",
+    "h1_em": "operations.",
+    "eyebrow": "Service · Custom Software Development · Srinagar",
+    "lead": "When spreadsheets and generic off-the-shelf software create bottlenecks, Duno engineers bespoke Laravel & MySQL business software shaped directly around your team workflows.",
+    "image": "duno-stayos-room-inventory-console.webp",
+    "alt": "Custom business software systems StayOS Hotel PMS and console engineered by Duno",
+    "service_need": "Custom Software / CRM",
+    "related_projects": ["stayos", "beetflow"],
+    "overview": "From front-desk hotel PMS inventory maps to lead-scoring CRMs and audited billing ledgers, we engineer software that keeps teams synchronized with strict database integrity and clear staff permissions.",
+    "capabilities": [
+      "Custom CRM, lead pipelines, and follow-up assignment systems",
+      "Property Management Systems (PMS), booking calendars & check-in workflows",
+      "Inventory management, supplier tracking, Billing & GST invoice modules",
+      "Role-based staff accounts, audit trails, and operational dashboards",
+      "CSV / Excel imports, scheduled exports & automated notification alerts"
+    ],
+    "faqs": [
+      {
+        "q": "Why choose custom software over ready-made subscriptions?",
+        "a": "Ready-made tools lock your workflow into rigid templates and recurring per-seat fees. Custom Laravel software reflects your exact approval steps, tax rules, and reporting formats while giving your company code ownership."
+      },
+      {
+        "q": "Can Duno build hospitality or inventory software in Srinagar?",
+        "a": "Yes. Our StayOS hotel PMS handles multi-floor room inventory, reservations, walk-ins, housekeeping, and dining KOT tickets, while our custom backend modules cover inventory, invoicing, and CRM tracking."
+      },
+      {
+        "q": "Is our business software source code handed over after launch?",
+        "a": "Yes. Upon final milestone delivery and settlement, your organization receives clean repository code ownership and deployment documentation."
+      }
+    ]
+  },
+  {
+    "slug": "web-application-development",
+    "nav_label": "Web Apps & SaaS",
+    "title": "Web Application & SaaS Development Company in Kashmir | Duno",
+    "meta_description": "Full-stack web applications, multi-tenant SaaS products, Laravel APIs, customer portals, and Progressive Web Apps engineered in Kashmir.",
+    "seo_heading": "Web Application & SaaS Development in Kashmir",
+    "h1_line_1": "Scalable web apps",
+    "h1_line_2": "and SaaS built in",
+    "h1_em": "Srinagar.",
+    "eyebrow": "Service · Web Applications & SaaS Engineering",
+    "lead": "Full-stack Laravel, PHP 8, MySQL, Redis, and JavaScript web applications built for multi-user workspaces, SaaS products, and high-reliability customer portals.",
+    "image": "duno-stayos-hotel-management-pms-kashmir.webp",
+    "alt": "Full-stack SaaS and web application engineering by Duno featuring StayOS multi-floor dashboard",
+    "service_need": "SaaS Product",
+    "related_projects": ["stayos", "beetflow", "frontier-mashaal"],
+    "overview": "Building a SaaS product or mission-critical web app requires disciplined relational schema design, predictable background queues, role-based access control, and fast frontend reactivity.",
+    "capabilities": [
+      "Multi-tenant SaaS product architecture & subscription lifecycle engineering",
+      "Laravel 13 & PHP 8 API backends paired with React, Vue, or modular JavaScript",
+      "Redis caching, background job queues, and transactional reliability",
+      "Installable Progressive Web Apps (PWAs) built for flaky regional mobile networks",
+      "Docker & Linux deployment readiness with CI test verification"
+    ],
+    "faqs": [
+      {
+        "q": "Which tech stack does Duno use for web apps and SaaS platforms?",
+        "a": "Our primary production stack centers on Laravel, PHP 8, MySQL, Redis, REST APIs, and modern JavaScript (including React/Vue and GSAP UI layers), deployed on Linux/Docker cloud infrastructure."
+      },
+      {
+        "q": "Can Duno build an installable PWA that works reliably on slow mobile connections?",
+        "a": "Yes. Platforms such as Frontier Mashaal and StayOS demonstrate our installable PWA architecture with asset caching and fast initial document rendering."
+      }
+    ]
+  },
+  {
+    "slug": "ecommerce-development",
+    "nav_label": "E-Commerce Development",
+    "title": "E-Commerce Website Development in Kashmir & Srinagar | Duno",
+    "meta_description": "Custom e-commerce stores, dry fruit & specialty food storefronts, pincode delivery checks, and Razorpay integrations built in Kashmir by Duno.",
+    "seo_heading": "E-Commerce Development in Kashmir",
+    "h1_line_1": "Online stores built",
+    "h1_line_2": "for Kashmiri",
+    "h1_em": "commerce.",
+    "eyebrow": "Service · E-Commerce Storefront Development",
+    "lead": "Fast direct-to-consumer e-commerce platforms built on Laravel for dry fruits, saffron, organic food brands, and multi-category retail businesses across Kashmir and India.",
+    "image": "duno-driyum-ecommerce-development-kashmir.webp",
+    "alt": "Custom Laravel e-commerce storefront development by Duno featuring Driyum",
+    "service_need": "E-Commerce Store",
+    "related_projects": ["driyum", "al-barr-foods"],
+    "overview": "Shipping Driyum and Al Barr Foods taught us what Kashmiri and Indian online shoppers expect: instant mobile loading, clear gram-weight variants, pincode delivery transparency, combo merchandising, Razorpay checkout, and Cash on Delivery options.",
+    "capabilities": [
+      "Custom Laravel D2C e-commerce storefronts with persistent carts and wishlists",
+      "Pack-weight variants (100g/250g/500g), wellness combo builders & tiered pricing",
+      "Razorpay payment gateway, UPI, COD & direct bank checkout flows",
+      "Geolocation and 6-digit pincode serviceability checkers for local delivery zones",
+      "Customer self-service order tracking and merchant fulfillment dashboards"
+    ],
+    "faqs": [
+      {
+        "q": "Can Duno build a dry fruit or Kashmiri saffron e-commerce website?",
+        "a": "Yes. Both Driyum and Al Barr Foods run on custom Laravel commerce architectures handling multi-weight SKU variants, curated gift combos, local pincode verification, COD, and fast mobile checkout."
+      },
+      {
+        "q": "Do your e-commerce builds support Razorpay, UPI, and Cash on Delivery?",
+        "a": "Yes. We integrate Razorpay payments alongside configurable Cash on Delivery and bank transfer instructions cleanly inside checkout."
+      }
+    ]
+  },
+  {
+    "slug": "business-automation",
+    "nav_label": "Automation & AI",
+    "title": "Business Automation & API Integration in Srinagar, Kashmir | Duno",
+    "meta_description": "Workflow automation, lead qualification CRM pipelines, automated alerts, REST API integrations, and practical AI integrations by Duno in Kashmir.",
+    "seo_heading": "Business Automation & AI Integration in Kashmir",
+    "h1_line_1": "Automate repeat",
+    "h1_line_2": "operations with",
+    "h1_em": "clarity.",
+    "eyebrow": "Service · Workflow Automation & APIs",
+    "lead": "Eliminate manual data re-entry by connecting dynamic intake forms, lead routing rules, notifications, billing exports, and third-party APIs into reliable backend pipelines.",
+    "image": "duno-beetflow-lead-analytics-ui.webp",
+    "alt": "Business workflow automation and lead scoring analytics BeetFlow developed in Kashmir",
+    "service_need": "Automation & AI",
+    "related_projects": ["beetflow", "stayos"],
+    "overview": "Growing businesses waste hours moving enquiry rows across WhatsApp messages, web forms, invoices, and CSV exports. We automate operational handoffs cleanly inside Laravel queues and scheduled pipelines.",
+    "capabilities": [
+      "Automated lead capture forms, scoring rules, and sales follow-up reminders",
+      "Transactional email, SMS, webhook & third-party API synchronization",
+      "Scheduled CSV exports, audit logs & exception notifications",
+      "Practical AI-assisted classification or summarization where genuinely helpful"
+    ],
+    "faqs": [
+      {
+        "q": "What workflows benefit first from automation?",
+        "a": "Inbound enquiry routing, lead status updates, reservation notifications, automated invoice generation, and daily/weekly operational exports usually deliver immediate time savings."
+      }
+    ]
+  },
+  {
+    "slug": "ui-ux-design",
+    "nav_label": "UI/UX & Motion Design",
+    "title": "UI/UX Design, Creative & 3D Websites in Kashmir | Duno",
+    "meta_description": "Premium UI/UX design systems, creative GSAP animated websites, and interactive 3D web experiences engineered in Srinagar, Kashmir by Duno.",
+    "seo_heading": "UI/UX, Interactive & 3D Web Design in Kashmir",
+    "h1_line_1": "Distinct design",
+    "h1_line_2": "with disciplined",
+    "h1_em": "motion.",
+    "eyebrow": "Service · UI/UX & Interactive Web Experiences",
+    "lead": "Custom design systems, accessible interfaces, GSAP scroll choreography, and lightweight 3D/interactive visuals engineered to keep brands memorable without hurting load speed.",
+    "image": "duno-pw-climate-corporate-website-kashmir.webp",
+    "alt": "Clean UI/UX web design system and corporate platform presentation by Duno in Kashmir",
+    "service_need": "UI/UX Design",
+    "related_projects": ["pw-climate", "frontier-mashaal"],
+    "overview": "Visual craft and engineering speed reinforce each other. We pair cohesive typography and layout grids with GPU-composited motion that respects mobile networks and reduced-motion preferences.",
+    "capabilities": [
+      "Custom visual design systems, color/typography tokens & responsive grids",
+      "Interactive GSAP timelines, smooth scrolling & clean micro-interactions",
+      "Lightweight interactive 3D canvases and product showcases where appropriate",
+      "Accessibility-first semantic HTML, keyboard navigation & Core Web Vitals tuning"
+    ],
+    "faqs": [
+      {
+        "q": "Do creative animations and 3D elements slow down mobile performance or SEO?",
+        "a": "When engineered cleanly with server-rendered HTML text, GPU-composited CSS/GSAP transforms, compressed WebP assets, and reduced-motion fallbacks, creative websites stay crawlable and fast."
+      }
+    ]
+  }
+]

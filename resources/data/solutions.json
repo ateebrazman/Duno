@@ -1,0 +1,114 @@
+[
+  {
+    "slug": "hospitality",
+    "title": "Hotel Website & Management Software in Kashmir",
+    "short": "Cloud hotel PMS, multi-floor room inventory, direct bookings & restaurant POS built for Kashmir hospitality.",
+    "meta_description": "Hotel management software (PMS), room inventory dashboards, walk-in billing, and direct booking websites built in Srinagar, Kashmir by Duno.",
+    "eyebrow": "Industry Solution · Hospitality",
+    "h1_line_1": "Hotel software",
+    "h1_line_2": "built for",
+    "h1_em": "Kashmir.",
+    "lead": "Across Srinagar, Gulmarg, Pahalgam, and Ladakh properties, Duno builds connected property management systems and direct booking websites that replace scattered notebooks.",
+    "image": "duno-stayos-hotel-management-pms-kashmir.webp",
+    "alt": "StayOS Cloud Hotel Management PMS system built for hotels and resorts in Kashmir",
+    "primary_project": "stayos",
+    "related_service": "software-development",
+    "capabilities": [
+      "Visual multi-floor Room Inventory Maps (Occupied, Available, Cleaning, Maintenance)",
+      "Reservations, Walk-In Check-In/Check-Out, and Guest Directory management",
+      "Food & Dining KOT tickets integrated cleanly into guest billing ledgers",
+      "Mobile-first hotel websites built to drive direct room enquiries"
+    ],
+    "faqs": [
+      {
+        "q": "What does StayOS handle for a hotel or resort in Kashmir?",
+        "a": "StayOS manages floor-by-floor room availability, front-desk bookings and check-ins, housekeeping statuses, restaurant KOT orders, invoices, and staff audit logs inside one browser workspace."
+      },
+      {
+        "q": "Can Duno build both a hotel website and internal PMS together?",
+        "a": "Yes. We build custom responsive hotel showcase websites alongside backend reservation/enquiry management or full StayOS-style operational software."
+      }
+    ]
+  },
+  {
+    "slug": "tourism",
+    "title": "Travel Website & Lead Systems for Kashmir Tourism",
+    "short": "Tour enquiry websites, itinerary showcase platforms, and CRM lead qualification for Kashmir & Ladakh operators.",
+    "meta_description": "Custom travel agency websites, package enquiry flows, and lead CRM software for Kashmir and Ladakh tourism operators by Duno.",
+    "eyebrow": "Industry Solution · Tourism & Travel",
+    "h1_line_1": "Travel portals",
+    "h1_line_2": "and tour lead",
+    "h1_em": "systems.",
+    "lead": "Built to help Kashmir and Ladakh travel agencies present packages cleanly on mobile, qualify high-intent tour leads, and track follow-ups without losing enquiries.",
+    "image": "duno-beetflow-crm-software-kashmir.webp",
+    "alt": "BeetFlow lead management CRM and tourism campaign workflow engineered in Kashmir",
+    "primary_project": "beetflow",
+    "related_service": "business-automation",
+    "capabilities": [
+      "Fast mobile-first tour operator and destination websites built for peak season search",
+      "Dynamic campaign enquiry forms and automated lead scoring (BeetFlow workflows)",
+      "Pipeline dashboards showing hot leads, follow-up queues, and source tracking",
+      "Connection with hospitality stay workflows across Srinagar and regional circuits"
+    ],
+    "faqs": [
+      {
+        "q": "How does CRM automation help Kashmir travel agencies?",
+        "a": "During peak travel inquiries, structured intake forms paired with lead scoring and pending follow-up queues prevent potential group or hotel bookings from slipping through WhatsApp threads."
+      }
+    ]
+  },
+  {
+    "slug": "ecommerce",
+    "title": "E-Commerce & Dry Fruit Storefront Systems in Kashmir",
+    "short": "Custom Laravel online stores for Kashmiri dry fruits, saffron, organic food brands, and regional D2C retail.",
+    "meta_description": "Custom e-commerce development for Kashmiri dry fruit, saffron, organic food, and retail stores built in Srinagar by Duno.",
+    "eyebrow": "Industry Solution · E-Commerce & Specialty Foods",
+    "h1_line_1": "Storefronts for",
+    "h1_line_2": "Kashmiri D2C",
+    "h1_em": "brands.",
+    "lead": "Engineered around Driyum and Al Barr Foods—giving food, dry fruit, saffron, and lifestyle brands fast mobile storefronts with real operational controls.",
+    "image": "duno-driyum-ecommerce-development-kashmir.webp",
+    "alt": "Driyum and Al Barr Foods custom e-commerce storefronts engineered in Kashmir by Duno",
+    "primary_project": "driyum",
+    "related_service": "ecommerce-development",
+    "capabilities": [
+      "Weight variants (100g, 250g, 500g) & curated gift/combo builders",
+      "Geolocation and 6-digit pincode delivery verification modals for Srinagar & J&K",
+      "Razorpay checkout, Cash on Delivery, and direct order tracking",
+      "Mobile app-style bottom dock navigation for fast repeat ordering"
+    ],
+    "faqs": [
+      {
+        "q": "Why use custom Laravel e-commerce for specialty food brands?",
+        "a": "Specialty brands often need multi-weight inventory, custom gift boxes, district-level delivery checks, and snappy mobile performance without bloated plugin fees."
+      }
+    ]
+  },
+  {
+    "slug": "retail",
+    "title": "Retail, Inventory & Business Software in Kashmir",
+    "short": "Custom billing workflows, stockist directories, catalog management, and CRM tools built for growing enterprises.",
+    "meta_description": "Custom inventory management, billing software, CRM pipelines, and B2B/B2C web platforms built in Srinagar, Kashmir by Duno.",
+    "eyebrow": "Industry Solution · Retail & Business Operations",
+    "h1_line_1": "Connected tools",
+    "h1_line_2": "for growing",
+    "h1_em": "businesses.",
+    "lead": "From commercial product catalogs like PW Climate to inventory ledgers and sales pipelines, Duno replaces disconnected spreadsheets with unified web software.",
+    "image": "duno-al-barr-catalog-combos-ui.webp",
+    "alt": "Retail product catalog and business operations system designed by Duno in Kashmir",
+    "primary_project": "al-barr-foods",
+    "related_service": "software-development",
+    "capabilities": [
+      "Centralized product catalog, pricing rule & multi-variant stock management",
+      "Lead & customer relationship pipelines with automated notifications",
+      "Billing ledgers, GST invoice workflows & CSV reporting",
+      "Corporate B2B/B2C web catalogs with service consultation workflows"
+    ],
+    "faqs": [
+      {
+        "q": "Can Duno unify online orders and internal inventory management?",
+        "a": "Yes. Because storefront and backend administration live inside the same Laravel architecture, catalog variants, order statuses, and stock updates share a single source of truth."
+      }
+    ]
+  }
+]

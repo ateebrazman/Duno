@@ -1,0 +1,55 @@
+{
+  "core": [
+    "Laravel",
+    "PHP 8",
+    "JavaScript",
+    "HTML5 / CSS3",
+    "React & Vue",
+    "GSAP",
+    "MySQL",
+    "Redis",
+    "REST APIs",
+    "Docker",
+    "Linux",
+    "Git",
+    "Razorpay"
+  ],
+  "matrix": [
+    {
+      "layer": "Backend",
+      "tech": "Laravel & PHP 8",
+      "scope": "Custom MVC architecture, queues & APIs",
+      "work": "StayOS"
+    },
+    {
+      "layer": "Commerce",
+      "tech": "Laravel 13 & Razorpay",
+      "scope": "Custom carts, variants & payment flows",
+      "work": "Driyum"
+    },
+    {
+      "layer": "Data",
+      "tech": "MySQL & Redis",
+      "scope": "Relational schemas, indexing & caching",
+      "work": "BeetFlow"
+    },
+    {
+      "layer": "Web App",
+      "tech": "PWA & Service Workers",
+      "scope": "Offline caching & installable apps",
+      "work": "Frontier Mashaal"
+    },
+    {
+      "layer": "Frontend",
+      "tech": "JavaScript, React & GSAP",
+      "scope": "Interactive motion & responsive UI",
+      "work": "Al Barr Foods"
+    },
+    {
+      "layer": "Infra",
+      "tech": "Docker, Linux & Git CI",
+      "scope": "Predictable builds & cloud deployment",
+      "work": "PW Climate"
+    }
+  ]
+}

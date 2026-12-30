@@ -1,0 +1,218 @@
+[
+  {
+    "slug": "beetflow",
+    "title": "BeetFlow",
+    "client": "BeetFlow Platform",
+    "industry": "B2B SaaS & Sales Operations",
+    "kind": "Lead CRM & Automation",
+    "category": "software",
+    "year": 2025,
+    "image": "duno-beetflow-crm-software-kashmir.webp",
+    "alt": "BeetFlow Lead Intelligence CRM dashboard developed by Duno in Kashmir showing conversion velocity and scoring metrics",
+    "extra": "duno-beetflow-lead-analytics-ui.webp",
+    "extra_alt": "BeetFlow campaign analytics, conversion chart, and pipeline status breakdown interface",
+    "live_url": "https://beetflow.app/",
+    "live_status": "Verified platform archive (domain offline during recent audit)",
+    "related_services": ["software-development", "business-automation"],
+    "role": ["Product Architecture", "Laravel Backend", "CRM Workflows", "Analytics UI"],
+    "stack": ["Laravel", "PHP", "MySQL", "JavaScript", "REST APIs", "CSV Pipeline"],
+    "intro": "A lead management and workflow automation application built to capture enquiries via dynamic forms, score lead readiness, and keep sales pipelines organized in one workspace.",
+    "challenge": "Growing sales and outreach teams frequently lose track of inbound prospects across scattered forms, video engagement links, and manual spreadsheets, making follow-up prioritization slow and inconsistent.",
+    "approach": "We structured BeetFlow around a centralized Lead Center featuring dynamic public forms, campaign links, a scoring rules configuration layer, acquisition velocity charts, temperature buckets (Hot, Warm, Cold), activity logs, and clean CSV exports.",
+    "features": [
+      "Centralized Lead Center dashboard with status and readiness KPI strips",
+      "Dynamic form builder & shareable registration links for campaigns",
+      "Configurable lead scoring rules and temperature distribution tracking",
+      "Video engagement tracking, follow-up queues & audit activity logs"
+    ],
+    "results": [
+      {"value": "CRM", "suffix": "", "label": "Unified pipeline replacing scattered spreadsheets"},
+      {"value": "Dynamic", "suffix": "", "label": "Public forms, scoring rules & CSV exports"},
+      {"value": "Full-Stack", "suffix": "", "label": "Role-based dashboard & campaign tracking"}
+    ],
+    "highlight": {
+      "text": "Designed so sales teams see lead status, engagement history, and pending follow-ups in one structured dashboard rather than chasing manual spreadsheets.",
+      "who": "Architecture Note · BeetFlow Lead Intelligence Engine"
+    }
+  },
+  {
+    "slug": "stayos",
+    "title": "StayOS",
+    "client": "StayOS Cloud Hotel PMS",
+    "industry": "Hospitality & Property Operations",
+    "kind": "Hotel Management PMS",
+    "category": "software",
+    "year": 2026,
+    "image": "duno-stayos-hotel-management-pms-kashmir.webp",
+    "alt": "StayOS Cloud Hotel Management PMS dashboard built for hospitality operations in Kashmir showing room inventory across floors",
+    "extra": "duno-stayos-room-inventory-console.webp",
+    "extra_alt": "StayOS front-desk operations console paired with encrypted workstation sign-in portal",
+    "live_url": "https://stayos.dekholadakh.org/",
+    "live_status": "Verified live workstation portal",
+    "related_services": ["software-development", "web-application-development"],
+    "role": ["System Engineering", "Laravel & MySQL", "Room Inventory UX", "Billing & KOT"],
+    "stack": ["Laravel", "PHP", "MySQL", "Redis", "JavaScript", "Installable PWA"],
+    "intro": "A web-based cloud Property Management System (PMS v1.3) uniting room availability, reservations, walk-in check-ins, housekeeping statuses, dining POS, and billing ledgers.",
+    "challenge": "Independent resorts and multi-floor properties often rely on disconnected front-desk notebooks and billing tools, causing friction during room handovers, walk-in allocation, and unpaid invoice reconciliation.",
+    "approach": "We built StayOS with an interactive multi-floor Room Inventory Map (Grid and Calendar views), one-click Quick Actions for check-in/check-out, integrated Food & Dining KOT orders, guest directories, staff role accounts, and timestamped activity logs.",
+    "features": [
+      "Floor-by-floor Room Inventory Map with Occupied, Cleaning, and Maintenance states",
+      "Reservations, Walk-in Bookings, Check-In/Check-Out, and Guest Directory",
+      "Integrated Food & Dining POS (KOT tickets), Bills & Financial Ledger",
+      "Workstation security, staff permissions & immutable audit logs"
+    ],
+    "results": [
+      {"value": "PMS v1.3", "suffix": "", "label": "End-to-end reservations, inventory & ledger"},
+      {"value": "Multi-Floor", "suffix": "", "label": "Live grid & calendar room status visibility"},
+      {"value": "Audited", "suffix": "", "label": "Staff workstation logs & dining KOT billing"}
+    ],
+    "highlight": {
+      "text": "Every room transition, housekeeping update, dining ticket, and guest folio stays synchronized on one shared operational timeline.",
+      "who": "Architecture Note · StayOS Property Management System"
+    }
+  },
+  {
+    "slug": "driyum",
+    "title": "Driyum",
+    "client": "Driyum Foods",
+    "industry": "D2C Consumer Food & Snacks",
+    "kind": "E-Commerce Storefront",
+    "category": "ecommerce",
+    "year": 2026,
+    "image": "duno-driyum-ecommerce-development-kashmir.webp",
+    "alt": "Driyum custom Laravel 13 e-commerce website built in Kashmir featuring desktop storefront and mobile shopping experience",
+    "extra": "duno-driyum-mobile-shopping-ui.webp",
+    "extra_alt": "Driyum online store combo merchandising and mobile dock navigation interface",
+    "live_url": "https://driyum.com/",
+    "live_status": "Verified live Laravel 13 storefront",
+    "related_services": ["ecommerce-development", "website-development"],
+    "role": ["Laravel 13 Architecture", "Storefront UI", "Mobile App UX", "Checkout Flow"],
+    "stack": ["Laravel 13", "PHP", "MySQL", "JavaScript", "CSS3", "Order Tracking"],
+    "intro": "A modern direct-to-consumer e-commerce platform built on Laravel 13 for Kashmiri dehydrated healthy fruit snacks, vegetables (Hokh Suin), and curated combo boxes.",
+    "challenge": "To introduce dehydrated fruit and vegetable snacking online across local and national buyers, the brand needed an energetic, fast-loading storefront with smooth combo merchandising and a native-feeling mobile bar.",
+    "approach": "We engineered the storefront on Laravel 13 with dedicated category merchandising (Snacks, Hokh Suin, Combos), retail partner availability tickers, quick-add cart and wishlist workflows, mobile bottom dock navigation, and direct order tracking.",
+    "features": [
+      "Custom Laravel 13 commerce backend with persistent cart & wishlist state",
+      "Curated combo drops, promotional pricing tags & offline stockist marquee",
+      "Mobile-first bottom app bar (Home, Shop, Cart, Track Order, Menu)",
+      "Self-service customer account and real-time order status tracking"
+    ],
+    "results": [
+      {"value": "Laravel 13", "suffix": "", "label": "Modern PHP commerce foundation & session state"},
+      {"value": "Mobile UX", "suffix": "", "label": "Bottom dock navigation & fast combo checkout"},
+      {"value": "D2C Ready", "suffix": "", "label": "Integrated order tracking & retail marquee"}
+    ],
+    "highlight": {
+      "text": "Built cleanly on Laravel 13 so mobile shoppers move from curated snack combos to tracked checkout without heavy third-party storefront bloat.",
+      "who": "Architecture Note · Driyum Direct-to-Consumer Storefront"
+    }
+  },
+  {
+    "slug": "frontier-mashaal",
+    "title": "Frontier Mashaal",
+    "client": "FM Media Network India Pvt. Ltd.",
+    "industry": "Digital Media & Broadcasting",
+    "kind": "Digital Media PWA",
+    "category": "media",
+    "year": 2026,
+    "image": "duno-frontier-mashaal-digital-media-pwa-kashmir.webp",
+    "alt": "Frontier Mashaal digital media platform and Progressive Web App developed in Kashmir shown on desktop and mobile",
+    "extra": "duno-frontier-mashaal-newsroom-interface.webp",
+    "extra_alt": "Frontier Mashaal editorial newsroom and video formats interface",
+    "live_url": "https://fmmedianetwork.com/",
+    "live_status": "Verified live newsroom & PWA",
+    "related_services": ["web-application-development", "website-development"],
+    "role": ["PWA Engineering", "PHP 8.5 / Laravel", "Editorial Design", "Video & Reels UX"],
+    "stack": ["PHP 8.5", "Laravel", "Progressive Web App", "Service Worker", "CSS3", "JS"],
+    "intro": "An integrated digital media platform and installable Progressive Web App bringing newsroom coverage, original video shows, vertical 9:16 reels, and editorial deep dives under one roof.",
+    "challenge": "Modern regional media audiences switch rapidly between long-form journalism, vertical mobile clips, and broadcast video shows—requiring a unified platform that loads reliably even over intermittent connectivity.",
+    "approach": "Built on PHP 8.5 and Laravel, we delivered a bold editorial front page paired with offline-ready PWA installation prompts, muted autoplay showreel hero playback, dedicated video/formats navigation, and team newsroom login.",
+    "features": [
+      "Installable Progressive Web App (PWA) with offline reading support",
+      "Unified multi-format publishing: written newsroom, long-form blogs & coverage",
+      "Original video shows and vertical 9:16 reels delivery",
+      "High-contrast editorial typography with fast mobile media controls"
+    ],
+    "results": [
+      {"value": "PWA", "suffix": "", "label": "Installable web app experience with offline caching"},
+      {"value": "Multi-Format", "suffix": "", "label": "Newsroom articles, video shows & vertical reels"},
+      {"value": "PHP 8.5", "suffix": "", "label": "High-speed backend & team publishing workflow"}
+    ],
+    "highlight": {
+      "text": "Editorial journalism, broadcast formats, and mobile-native video reels united inside an installable web platform.",
+      "who": "Architecture Note · FM Media Network PWA"
+    }
+  },
+  {
+    "slug": "al-barr-foods",
+    "title": "Al Barr Foods",
+    "client": "Al Barr — Khalis Wa Shifaf",
+    "industry": "Organic Staples & Food Retail",
+    "kind": "Food E-Commerce",
+    "category": "ecommerce",
+    "year": 2026,
+    "image": "duno-al-barr-foods-ecommerce-kashmir.webp",
+    "alt": "Al Barr Foods organic dry fruits and saffron e-commerce website in Srinagar, Kashmir",
+    "extra": "duno-al-barr-catalog-combos-ui.webp",
+    "extra_alt": "Al Barr Foods multi-weight product cards for Kashmiri almonds, raisins, cashews, and saffron",
+    "live_url": "https://albarrfoods.com/",
+    "live_status": "Verified live e-commerce platform",
+    "related_services": ["ecommerce-development", "website-development"],
+    "role": ["E-Commerce Engineering", "Pincode Serviceability", "Variant & Combo UX"],
+    "stack": ["Laravel", "PHP", "MySQL", "Geolocation API", "JavaScript", "FSSAI / COD Flow"],
+    "intro": "A regional specialty e-commerce storefront for Kashmiri organic dry fruits, Mogra saffron, pure honey, spices, and pulses with delivery-zone verification and flexible pack weights.",
+    "challenge": "Specialty food buyers in Jammu & Kashmir needed transparent weight selection, trust signals (FSSAI verification and direct sourcing), and clarity on express delivery availability across local valleys.",
+    "approach": "We developed a structured organic commerce catalog supporting 100g/250g/500g pack variants, custom Kashmiri Wellness Box bundling, geolocation & 6-digit pincode delivery detection, COD and bank transfer support.",
+    "features": [
+      "Geolocation & 6-digit pincode express delivery verification modal",
+      "Multi-weight pack variant switching (100g, 250g, 500g) & combo bundles",
+      "Category navigation for Dry Fruits, Saffron, Honey, Pulses & Spices",
+      "Cash on Delivery, Direct Bank Transfer & sticky bottom mobile dock"
+    ],
+    "results": [
+      {"value": "Pincode UX", "suffix": "", "label": "Express delivery zone & geolocation verification"},
+      {"value": "Variants", "suffix": "", "label": "Multi-weight catalog & custom wellness combos"},
+      {"value": "COD + Bank", "suffix": "", "label": "Local payment preferences built into checkout"}
+    ],
+    "highlight": {
+      "text": "Pincode delivery awareness, transparent gram-weight variants, and trust indicators engineered cleanly for regional grocery & specialty food retail.",
+      "who": "Architecture Note · Al Barr Organic Storefront"
+    }
+  },
+  {
+    "slug": "pw-climate",
+    "title": "PW Climate",
+    "client": "PW Climate Srinagar",
+    "industry": "HVAC & Renewable Heating",
+    "kind": "Corporate HVAC Platform",
+    "category": "websites",
+    "year": 2025,
+    "image": "duno-pw-climate-corporate-website-kashmir.webp",
+    "alt": "PW Climate Srinagar corporate heat pump website designed and built in Kashmir",
+    "extra": "duno-pw-climate-product-catalog-ui.webp",
+    "extra_alt": "PW Climate product line navigation and commercial HVAC overview interface",
+    "live_url": null,
+    "live_status": "Verified build showcase (staging domain offline during audit)",
+    "related_services": ["website-development", "ui-ux-design"],
+    "role": ["Corporate Web Design", "Product Catalog Architecture", "Service Enquiry Flow"],
+    "stack": ["HTML5", "CSS3", "JavaScript", "Laravel", "Responsive Grid"],
+    "intro": "A corporate website and product showcase for a Srinagar-based commercial and domestic heat pump provider built for Himalayan climate conditions.",
+    "challenge": "Customers researching high-capacity commercial and domestic heat pumps need immediate product clarity, installation gallery proof, and direct service request pathways without navigating cluttered brochure PDFs.",
+    "approach": "We built a crisp corporate web presence featuring bold local hero positioning, structured Products, Projects, Gallery, and Service navigation, and direct quotation touchpoints for commercial and residential buyers.",
+    "features": [
+      "Dedicated showcase for Commercial and Domestic Heat Pump lines",
+      "Structured Products dropdown, installation Projects & visual Gallery",
+      "Direct Service support & Contact quotation pathways",
+      "Clean responsive layout optimized for desktop and mobile discovery"
+    ],
+    "results": [
+      {"value": "Catalog UX", "suffix": "", "label": "Clear split across commercial & residential systems"},
+      {"value": "Kashmir Focus", "suffix": "", "label": "Regional climate positioning & service navigation"},
+      {"value": "Fast Static", "suffix": "", "label": "Lightweight layout built for rapid page loads"}
+    ],
+    "highlight": {
+      "text": "Built to give commercial contractors and homeowners straightforward product clarity and immediate consultation paths.",
+      "who": "Architecture Note · PW Climate Web Platform"
+    }
+  }
+]

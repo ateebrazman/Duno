@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "irfan-manzoor",
+    "name": "Irfan Manzoor",
+    "role": "Founder & Lead Full-Stack Architect",
+    "location": "Srinagar, Kashmir, India",
+    "bio": "Specializes in high-throughput Laravel backends, relational database architecture, Redis queues, and scalable business system engineering.",
+    "extended_bio": "Irfan leads system architecture and server engineering at Duno, designing relational MySQL schemas, multi-tenant business applications, API ecosystems, and operational consoles tailored for regional hospitality, commerce, and service companies.",
+    "skills": ["Laravel & PHP", "MySQL & Redis", "REST APIs", "Cloud DevOps", "SaaS Architecture"],
+    "featured_projects": ["stayos", "beetflow", "frontier-mashaal"],
+    "github": "https://github.com/irfanmanzoor",
+    "image": "duno-irfan-manzoor-founder-architect-kashmir.webp"
+  },
+  {
+    "slug": "ateeb-ramzan",
+    "name": "Ateeb Ramzan",
+    "role": "Lead Full-Stack Developer",
+    "location": "Srinagar, Kashmir, India",
+    "bio": "Focuses on reactive frontend engineering, custom CRM & e-commerce platforms, Razorpay payment flows, and sub-second interface tuning.",
+    "extended_bio": "Ateeb leads full-stack frontend and commerce execution at Duno—pairing Laravel 13 applications with modern JavaScript, responsive CSS design systems, interactive motion, Progressive Web Apps, and streamlined checkout workflows.",
+    "skills": ["Full-Stack JS", "Laravel Core", "CSS Design Systems", "Payment Gateways", "PWA & Motion UI"],
+    "featured_projects": ["driyum", "al-barr-foods", "pw-climate"],
+    "github": "https://github.com/ateebramzan",
+    "image": "duno-ateeb-ramzan-lead-developer-kashmir.webp"
+  }
+]

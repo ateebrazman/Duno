@@ -1,0 +1,122 @@
+[
+  {
+    "slug": "why-laravel-and-redis-anchor-our-business-systems",
+    "tag": "Architecture",
+    "date": "2026-03-14",
+    "updated_at": "2026-03-14",
+    "read": 5,
+    "author_slug": "irfan-manzoor",
+    "author_name": "Irfan Manzoor",
+    "image": "duno-laravel-redis-software-architecture-kashmir.webp",
+    "alt": "Laravel and Redis backend architecture overview for StayOS PMS and BeetFlow CRM built in Kashmir",
+    "related_service": "software-development",
+    "title": "Why Laravel and Redis anchor our core business systems",
+    "excerpt": "When engineering an operational platform like a hotel PMS or sales CRM, framework boredom is a feature: predictable queues, strict validation, and durable relational schemas.",
+    "body": [
+      "Every custom business application eventually runs into the same failure mode: fragmented state. A booking gets edited while housekeeping marks a room ready, or two staff members export invoices from different tabs.",
+      "Across platforms like StayOS and BeetFlow, we rely on Laravel paired with MySQL transactions and Redis-backed queues so critical writes stay atomic and audit trails stay trustworthy.",
+      "Instead of scattering business logic across client scripts or fragile webhook glue, form requests, policies, and explicit domain services enforce every transition on the server.",
+      "The payoff is long-term maintainability: clean deployments, straightforward onboarding for future engineers, and software a business owns rather than rents."
+    ]
+  },
+  {
+    "slug": "engineering-kashmiri-d2c-storefronts-for-mobile-speed",
+    "tag": "E-Commerce",
+    "date": "2026-02-22",
+    "updated_at": "2026-02-22",
+    "read": 4,
+    "author_slug": "ateeb-ramzan",
+    "author_name": "Ateeb Ramzan",
+    "image": "duno-kashmiri-d2c-ecommerce-speed-guide.webp",
+    "alt": "Mobile-first Kashmiri D2C e-commerce storefronts Driyum and Al Barr Foods engineered by Duno",
+    "related_service": "ecommerce-development",
+    "title": "Designing Kashmiri D2C storefronts built for mobile speed",
+    "excerpt": "Most regional shoppers arrive on mobile connections where sluggish generic themes lose the checkout before the product gallery finishes rendering.",
+    "body": [
+      "Building commerce for specialty brands such as Driyum and Al Barr Foods taught us that regional e-commerce lives or dies in the first three taps on a smartphone screen.",
+      "Shoppers want instant clarity on pack weight variants, pincode delivery serviceability, transparent combo pricing, and trusted checkout choices including Razorpay and Cash on Delivery.",
+      "By engineering lightweight Laravel storefronts with lean asset pipelines and purposeful bottom-bar navigation instead of multi-megabyte plugin stacks, product pages stay snappy even across regional networks.",
+      "Fast pages and clear logistics trust signals do far more for conversion than decorative popups ever will."
+    ]
+  },
+  {
+    "slug": "shipping-gsap-motion-without-hurting-core-web-vitals",
+    "tag": "Frontend",
+    "date": "2026-01-30",
+    "updated_at": "2026-01-30",
+    "read": 6,
+    "author_slug": "ateeb-ramzan",
+    "author_name": "Ateeb Ramzan",
+    "image": "duno-interactive-motion-core-web-vitals.webp",
+    "alt": "Fast interactive motion and Core Web Vitals optimization in custom websites built by Duno",
+    "related_service": "ui-ux-design",
+    "title": "Shipping expressive motion without sacrificing Core Web Vitals",
+    "excerpt": "Rich scroll choreography and GPU-composited transitions should elevate clarity, never lock scrolling or fail mobile responsiveness.",
+    "body": [
+      "Creative web engineering fails the moment motion competes with usability. If a scroll reveal causes layout shift or stalls touch scrolling on a mid-range phone, the choreography is unfinished.",
+      "At Duno, animations stick strictly to GPU-composited transform, opacity, and clip-path properties, synchronized through GSAP ScrollTrigger and cleaned up carefully on every route lifecycle.",
+      "We also honor prefers-reduced-motion as a first-class experience rather than an afterthought, ensuring every interactive route remains accessible without mandatory motion.",
+      "The result is work that feels custom-engineered without losing sub-second responsiveness."
+    ]
+  },
+  {
+    "slug": "how-website-development-cost-is-scoped-in-kashmir",
+    "tag": "Business Guide",
+    "date": "2026-12-10",
+    "updated_at": "2026-12-29",
+    "read": 5,
+    "author_slug": "irfan-manzoor",
+    "author_name": "Irfan Manzoor",
+    "image": "duno-custom-website-development-kashmir.webp",
+    "alt": "Website development cost factors and project scoping guide for businesses in Srinagar, Kashmir",
+    "related_service": "website-development",
+    "title": "How website and software development cost is scoped in Kashmir",
+    "excerpt": "Why flat one-size-fits-all pricing misleads businesses in Srinagar, and how page count, custom workflows, payment gateways, and code ownership drive real investment.",
+    "body": [
+      "Business owners in Srinagar often encounter dramatically different quotations—ranging from ultra-cheap pre-built themes to full custom engineering proposals—without an honest explanation of what sits underneath.",
+      "Three technical factors determine real website or software scope: whether layouts use original UI systems rather than recycled templates, whether custom backend logic is needed (such as hotel booking inventory, pincode delivery checks, or CRM roles), and whether third-party payment or shipping APIs must be integrated.",
+      "At Duno, we quote per project scope after a short discovery call so you only fund workflows your business genuinely requires—with clean source code handover rather than ongoing template lock-in.",
+      "Before comparing quotes, ask every vendor whether the final speed, mobile responsiveness, SEO schema, and repository ownership belong directly to your company."
+    ]
+  },
+  {
+    "slug": "custom-website-vs-wordpress-for-growing-kashmir-businesses",
+    "tag": "Business Guide",
+    "date": "2026-12-02",
+    "updated_at": "2026-12-29",
+    "read": 5,
+    "author_slug": "ateeb-ramzan",
+    "author_name": "Ateeb Ramzan",
+    "image": "duno-driyum-ecommerce-development-kashmir.webp",
+    "alt": "Comparison between custom Laravel websites and WordPress themes for businesses in Kashmir",
+    "related_service": "ecommerce-development",
+    "title": "Custom website vs WordPress: which fits a Kashmir business?",
+    "excerpt": "Choosing objectively between a content CMS like WordPress and a custom Laravel codebase based on speed, plugins, security, and operational complexity.",
+    "body": [
+      "WordPress works reasonably well when an organization only needs an editorial blog or simple brochure site updated weekly with standard publishing controls and minimal custom logic.",
+      "However, once a Kashmir business needs custom pack-weight pricing, district pincode delivery checks, multi-branch hotel inventory, CRM lead routing, or fast mobile checkout without loading dozens of conflicting plugins, custom Laravel engineering becomes markedly faster and more reliable.",
+      "Every extra third-party plugin adds database overhead, security maintenance, and layout fragility across updates.",
+      "Choosing custom code isn't about over-engineering—it is about owning software engineered specifically for how your customers browse and buy."
+    ]
+  },
+  {
+    "slug": "hotel-management-software-direct-bookings-kashmir",
+    "tag": "Hospitality",
+    "date": "2026-11-18",
+    "updated_at": "2026-12-29",
+    "read": 5,
+    "author_slug": "irfan-manzoor",
+    "author_name": "Irfan Manzoor",
+    "image": "duno-stayos-hotel-management-pms-kashmir.webp",
+    "alt": "Hotel management software and room inventory system StayOS built by Duno for Kashmir properties",
+    "related_service": "software-development",
+    "title": "How custom hotel management software simplifies Kashmir hospitality",
+    "excerpt": "Unifying room allocations, housekeeping handovers, walk-in billing, and dining KOT orders across hotels and resorts in Srinagar, Gulmarg, and Pahalgam.",
+    "body": [
+      "During peak Kashmir travel seasons across Srinagar, Gulmarg, Sonamarg, and Pahalgam, manual front-desk registers and disconnected spreadsheets break quickly.",
+      "When check-in statuses, room cleaning readiness, restaurant KOT charges, and unpaid bills sit in separate places, reception teams spend critical guest hours reconciling ledgers instead of welcoming travelers.",
+      "Building StayOS showed how a browser-based PMS designed specifically for regional property workflows—complete with visual floor grids, one-click walk-ins, and audited billing—keeps front office, kitchen, and housekeeping aligned in real time.",
+      "Combined with a direct mobile-first hotel website and transparent enquiry workflow, properties depend less on manual phone coordination."
+    ]
+  }
+]

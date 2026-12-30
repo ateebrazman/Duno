@@ -1,0 +1,22 @@
+[
+  {
+    "no": "01",
+    "title": "Discover",
+    "body": "We audit your operational workflows, business goals, user journeys, and technical constraints before committing to a single table or layout."
+  },
+  {
+    "no": "02",
+    "title": "Design",
+    "body": "We shape the database architecture, API contracts, component hierarchy, and interactive prototypes so form and function work together."
+  },
+  {
+    "no": "03",
+    "title": "Develop",
+    "body": "We engineer the frontend, Laravel backend, payment gateways, and automation pipelines in clean, tested milestones you can review live."
+  },
+  {
+    "no": "04",
+    "title": "Test & Launch",
+    "body": "We verify functional workflows, mobile responsiveness, security checks, and page speed before deploying cleanly with full handover."
+  }
+]

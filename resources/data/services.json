@@ -1,0 +1,70 @@
+[
+  {
+    "id": "websites",
+    "no": "01",
+    "slug": "website-development",
+    "title": "Websites & Digital UI",
+    "short": "Custom websites, creative interactive experiences, and SEO-ready frontend architecture.",
+    "body": "We design and build custom corporate websites, brand experiences, landing pages, and content platforms engineered cleanly from first interaction to technical SEO—without slow bloated templates.",
+    "image": "duno-custom-website-development-kashmir.webp",
+    "alt": "Custom business website development portfolio showcase by Duno in Kashmir featuring PW Climate and Frontier Mashaal",
+    "items": [
+      "Custom corporate & business websites",
+      "Creative animated interfaces & 3D/GSAP motion",
+      "UI/UX design systems & responsive prototyping",
+      "CMS-powered sites, editorial newsrooms & portfolios",
+      "Technical SEO, structured schema & Core Web Vitals"
+    ]
+  },
+  {
+    "id": "software",
+    "no": "02",
+    "slug": "software-development",
+    "title": "Custom Software & SaaS",
+    "short": "Bespoke web apps, hotel PMS, CRM tools, and multi-tenant SaaS products built on Laravel.",
+    "body": "Off-the-shelf software forces businesses into awkward workarounds. We architect database-driven applications, property management systems, customer portals, and SaaS platforms around how your team actually works.",
+    "image": "duno-custom-software-saas-development-kashmir.webp",
+    "alt": "Custom software and SaaS engineering showcase by Duno showing StayOS Hotel PMS and BeetFlow CRM dashboards",
+    "items": [
+      "Business management systems, CRM & ERP modules",
+      "Multi-tenant SaaS architecture & subscription billing",
+      "Role-based admin dashboards & customer portals",
+      "Booking, inventory, billing & reporting platforms",
+      "REST APIs, Progressive Web Apps & real-time queues"
+    ]
+  },
+  {
+    "id": "ecommerce",
+    "no": "03",
+    "slug": "ecommerce-development",
+    "title": "E-Commerce Systems",
+    "short": "Direct-to-consumer storefronts, pincode logistics, cart workflows, and Razorpay integrations.",
+    "body": "We engineer custom commerce storefronts tailored for regional and international brands—combining mobile-first shopping speed with real operational controls for variants, delivery zones, and order fulfillment.",
+    "image": "duno-ecommerce-storefront-development-kashmir.webp",
+    "alt": "E-commerce storefront development showcase by Duno featuring Al Barr Foods and Driyum online stores in Kashmir",
+    "items": [
+      "Custom Laravel & reactive D2C storefronts",
+      "Weight variants, combo builders & bulk pricing rules",
+      "Razorpay & payment gateway checkout flows",
+      "Pincode serviceability & delivery-zone validation",
+      "Order tracking portals, inventory & customer accounts"
+    ]
+  },
+  {
+    "id": "automation",
+    "no": "04",
+    "slug": "business-automation",
+    "title": "Automation & AI Integration",
+    "short": "Workflow pipelines, automated notifications, lead scoring, and practical system integrations.",
+    "body": "Manual spreadsheets and disconnected tools slow down growing teams. We wire automated notifications, lead routing pipelines, third-party API syncs, and practical AI helpers directly into your operations.",
+    "image": "duno-business-automation-ai-integration-kashmir.webp",
+    "alt": "Business workflow automation and API integration systems interface built by Duno in Srinagar",
+    "items": [
+      "Lead capture, scoring & CRM workflow automation",
+      "Automated email, SMS & webhook notification pipelines",
+      "Scheduled reporting, CSV exports & audit logs",
+      "Payment gateway, shipping & third-party API integrations",
+      "Practical AI-assisted classification where workflows benefit"
+    ]
+  }
+]

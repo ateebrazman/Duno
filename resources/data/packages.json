@@ -1,0 +1,310 @@
+[
+  {
+    "id": "static",
+    "label": "Static Website",
+    "short_label": "Static",
+    "description": "High-speed corporate websites and product landing pages.",
+    "plans": [
+      {
+        "id": "static-starter",
+        "tier": "Tier 01 · Landing Page",
+        "name": "Static Landing Page",
+        "desc": "Best for single product launches, campaign pages, or event promotions.",
+        "price_std": "₹14,999",
+        "price_mng": "₹14,999",
+        "period_std": "+ zero hidden fees",
+        "period_mng": "+ ₹999/mo maintenance",
+        "delivery": "3–5 Days",
+        "scope": "1 Focused Page",
+        "budget_match": "₹15k – ₹35k",
+        "needs": ["Custom Website"],
+        "featured": false,
+        "cta": "Choose Landing Page",
+        "features": [
+          "Custom modern responsive single page",
+          "Fast asset optimization & clean load speed",
+          "Lead contact form & WhatsApp integration",
+          "SSL certificate & hosting setup assistance",
+          "30 days included technical support"
+        ]
+      },
+      {
+        "id": "static-business",
+        "tier": "Tier 02 · Recommended",
+        "name": "Starter Corporate Website",
+        "desc": "Best for companies needing a fast, modern multi-page corporate website.",
+        "price_std": "₹29,999",
+        "price_mng": "₹29,999",
+        "period_std": "+ zero hidden fees",
+        "period_mng": "+ ₹1,499/mo maintenance",
+        "delivery": "5–7 Days",
+        "scope": "Up to 5 Custom Pages",
+        "budget_match": "₹15k – ₹35k",
+        "needs": ["Custom Website"],
+        "featured": true,
+        "cta": "Choose Corporate Website",
+        "features": [
+          "Custom modern responsive multi-page design",
+          "Structured SEO & Schema markup setup",
+          "Lead contact form & WhatsApp integration",
+          "SSL certificate & domain setup assistance",
+          "30 days included technical support"
+        ]
+      },
+      {
+        "id": "static-custom",
+        "tier": "Tier 03 · Enterprise",
+        "name": "Pro Multi-Page Portal",
+        "desc": "Best for established businesses requiring multi-branch pages and rich media.",
+        "price_std": "₹49,999",
+        "price_mng": "₹49,999",
+        "period_std": "+ zero hidden fees",
+        "period_mng": "+ ₹2,499/mo maintenance",
+        "delivery": "7–10 Days",
+        "scope": "Up to 15 Custom Pages",
+        "budget_match": "₹35k – ₹75k",
+        "needs": ["Custom Website", "UI/UX Design"],
+        "featured": false,
+        "cta": "Choose Multi-Page Portal",
+        "features": [
+          "Custom multi-page architecture & case layouts",
+          "Interactive GSAP motion & transitions",
+          "Multi-language & local SEO readiness",
+          "Analytics & conversion event integration",
+          "60 days priority technical support"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dynamic",
+    "label": "Dynamic Website",
+    "short_label": "Dynamic CMS",
+    "description": "CMS-managed portals with admin panels, roles, and lead workflows.",
+    "plans": [
+      {
+        "id": "dynamic-starter",
+        "tier": "Tier 01 · CMS Starter",
+        "name": "CMS Managed Website",
+        "desc": "Best for blogs, news platforms, or businesses updating content regularly.",
+        "price_std": "₹34,999",
+        "price_mng": "₹34,999",
+        "period_std": "+ zero hidden fees",
+        "period_mng": "+ ₹1,999/mo maintenance",
+        "delivery": "7–10 Days",
+        "scope": "Admin Content Panel",
+        "budget_match": "₹15k – ₹35k",
+        "needs": ["Custom Website", "Web Application"],
+        "featured": false,
+        "cta": "Choose CMS Starter",
+        "features": [
+          "Custom admin CMS content management",
+          "Dynamic insights, news & service managers",
+          "Automated lead storage & email alerts",
+          "SEO-ready clean URL slug routing",
+          "30 days included technical support"
+        ]
+      },
+      {
+        "id": "dynamic-business",
+        "tier": "Tier 02 · Recommended",
+        "name": "Dynamic Business Site",
+        "desc": "Best for growing companies needing custom forms, CRM leads, and user roles.",
+        "price_std": "₹59,999",
+        "price_mng": "₹59,999",
+        "period_std": "+ zero hidden fees",
+        "period_mng": "+ ₹2,999/mo maintenance",
+        "delivery": "2 Weeks",
+        "scope": "Laravel DB + Admin Panel",
+        "budget_match": "₹35k – ₹75k",
+        "needs": ["Custom Website", "Web Application", "Custom Software / CRM"],
+        "featured": true,
+        "cta": "Start Dynamic Project",
+        "features": [
+          "Full custom admin dashboard & user roles",
+          "Lead CRM pipeline & automated email alerts",
+          "Dynamic page builder & content modules",
+          "Relational MySQL schema & media backups",
+          "60 days priority support & updates"
+        ]
+      },
+      {
+        "id": "dynamic-custom",
+        "tier": "Tier 03 · Enterprise Portal",
+        "name": "Enterprise Portal & CMS",
+        "desc": "Best for multi-role enterprise portals with external API integrations.",
+        "price_std": "₹89,999",
+        "price_mng": "₹89,999",
+        "period_std": "+ zero hidden fees",
+        "period_mng": "+ ₹3,999/mo maintenance",
+        "delivery": "3 Weeks",
+        "scope": "Multi-Role CMS & APIs",
+        "budget_match": "₹75k – ₹2L",
+        "needs": ["Web Application", "Custom Software / CRM"],
+        "featured": false,
+        "cta": "Discuss Enterprise Portal",
+        "features": [
+          "Custom REST API integrations & webhooks",
+          "Role-based access control & audit logs",
+          "High-performance Redis caching setup",
+          "Dedicated lead engineer & clean handover",
+          "90 days post-launch technical support"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ecommerce",
+    "label": "E-Commerce Store",
+    "short_label": "E-Commerce",
+    "description": "Online storefronts built around payments, inventory, and orders.",
+    "plans": [
+      {
+        "id": "ecommerce-starter",
+        "tier": "Tier 01 · Store Launch",
+        "name": "Starter Online Store",
+        "desc": "Best for boutique and D2C brands launching with smooth online checkout.",
+        "price_std": "₹39,999",
+        "price_mng": "₹39,999",
+        "period_std": "+ zero hidden fees",
+        "period_mng": "+ ₹1,999/mo maintenance",
+        "delivery": "10–12 Days",
+        "scope": "Up to 50 Products",
+        "budget_match": "₹35k – ₹75k",
+        "needs": ["E-Commerce Store"],
+        "featured": false,
+        "cta": "Launch Starter Store",
+        "features": [
+          "Custom online storefront & shopping cart",
+          "Razorpay / payment gateway & COD support",
+          "Product variants, inventory & order console",
+          "Customer order tracking & email receipts",
+          "30 days included technical support"
+        ]
+      },
+      {
+        "id": "ecommerce-business",
+        "tier": "Tier 02 · Recommended",
+        "name": "Pro E-Commerce Platform",
+        "desc": "Best for scaling retail brands needing coupons, pincode rules, and analytics.",
+        "price_std": "₹79,999",
+        "price_mng": "₹79,999",
+        "period_std": "+ zero hidden fees",
+        "period_mng": "+ ₹3,499/mo maintenance",
+        "delivery": "2–3 Weeks",
+        "scope": "Unlimited Products",
+        "budget_match": "₹75k – ₹2L",
+        "needs": ["E-Commerce Store", "Web Application"],
+        "featured": true,
+        "cta": "Start Pro E-Commerce",
+        "features": [
+          "Unlimited products, combos & categories",
+          "Coupons, upsells, wishlist & GST invoices",
+          "Customer accounts & order history portal",
+          "WhatsApp / email order status notifications",
+          "90 days priority support & updates"
+        ]
+      },
+      {
+        "id": "ecommerce-custom",
+        "tier": "Tier 03 · Multi-Vendor",
+        "name": "Custom Multi-Vendor Store",
+        "desc": "Best for marketplace platforms with seller payouts and courier APIs.",
+        "price_std": "₹1,29,999+",
+        "price_mng": "₹1,29,999+",
+        "period_std": "+ zero hidden fees",
+        "period_mng": "+ ₹4,999/mo maintenance",
+        "delivery": "3–4 Weeks",
+        "scope": "Multi-Vendor Marketplace",
+        "budget_match": "₹75k – ₹2L",
+        "needs": ["E-Commerce Store", "Web Application", "Custom Software / CRM"],
+        "featured": false,
+        "cta": "Discuss Marketplace",
+        "features": [
+          "Multi-vendor seller payouts & commission engine",
+          "Courier & shipping API integrations",
+          "Advanced attribute search & catalog filters",
+          "Dedicated production deployment & monitoring",
+          "180 days ongoing maintenance support"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "webapp",
+    "label": "Web App & SaaS",
+    "short_label": "Web App & SaaS",
+    "description": "Custom business systems, CRM/PMS consoles, and SaaS platforms.",
+    "plans": [
+      {
+        "id": "webapp-starter",
+        "tier": "Tier 01 · MVP Build",
+        "name": "MVP Web Application",
+        "desc": "Best for founders launching a working full-stack product build quickly.",
+        "price_std": "₹49,999",
+        "price_mng": "₹49,999",
+        "period_std": "+ zero hidden fees",
+        "period_mng": "+ ₹2,999/mo maintenance",
+        "delivery": "2 Weeks",
+        "scope": "Full-Stack MVP Engine",
+        "budget_match": "₹35k – ₹75k",
+        "needs": ["Web Application", "SaaS Product"],
+        "featured": false,
+        "cta": "Build MVP Application",
+        "features": [
+          "Custom user auth & role-based permissions",
+          "Laravel full-stack architecture & queues",
+          "Operational admin management dashboard",
+          "REST API endpoints & normalized DB schema",
+          "60 days technical support"
+        ]
+      },
+      {
+        "id": "webapp-business",
+        "tier": "Tier 02 · Recommended",
+        "name": "Full-Stack Business App",
+        "desc": "Best for teams automating reservations, billing, inventory, or CRM workflows.",
+        "price_std": "₹99,999",
+        "price_mng": "₹99,999",
+        "period_std": "+ zero hidden fees",
+        "period_mng": "+ ₹4,999/mo maintenance",
+        "delivery": "3–4 Weeks",
+        "scope": "Enterprise Full-Stack",
+        "budget_match": "₹75k – ₹2L",
+        "needs": ["Web Application", "Custom Software / CRM"],
+        "featured": true,
+        "cta": "Start Web Application",
+        "features": [
+          "Relational MySQL & Redis queue architecture",
+          "Real-time operational analytics dashboard",
+          "Automated PDF invoices & report generation",
+          "Payment gateway & third-party API webhooks",
+          "90 days priority post-launch support"
+        ]
+      },
+      {
+        "id": "webapp-custom",
+        "tier": "Tier 03 · Cloud SaaS",
+        "name": "Custom SaaS & Cloud System",
+        "desc": "Best for multi-tenant SaaS products and large-scale operational platforms.",
+        "price_std": "Custom Scope",
+        "price_mng": "Custom Scope",
+        "period_std": "+ tailored to scope",
+        "period_mng": "+ tailored maintenance",
+        "delivery": "Custom Scope",
+        "scope": "Dedicated Architecture",
+        "budget_match": "₹2L+ / Custom",
+        "needs": ["SaaS Product", "Custom Software / CRM", "Automation & AI"],
+        "featured": false,
+        "cta": "Discuss Custom SaaS",
+        "features": [
+          "Multi-tenant SaaS application architecture",
+          "Production Linux, Docker & queue scaling",
+          "Custom automated workflows & API pipelines",
+          "Dedicated senior engineering team oversight",
+          "Long-term SLA support & complete source IP"
+        ]
+      }
+    ]
+  }
+]

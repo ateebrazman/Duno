@@ -1,0 +1,430 @@
+@media (width <= 1100px) {
+    .nav {
+        display: none;
+    }
+
+    .hdr__cta {
+        margin-left: auto;
+    }
+
+    .hdr__menu {
+        margin-left: 0;
+        display: flex;
+    }
+
+    .ftr__grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .deal__row {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .deal__img {
+        height: clamp(160px, 22svh, 260px);
+    }
+
+    .team__grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 28px;
+    }
+
+    .team__note {
+        grid-column: 1 / -1;
+        padding-left: 0;
+        padding-top: 16px;
+    }
+
+    .plans__grid {
+        grid-template-columns: 1fr;
+        max-width: 620px;
+    }
+
+    .jgrid__rest,
+    .case__facts {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (width <= 820px) {
+    .hdr__cta {
+        display: none;
+    }
+
+    .hdr__menu {
+        margin-left: auto;
+    }
+
+    .menu__body {
+        grid-template-columns: 1fr;
+    }
+
+    .menu__preview {
+        display: none;
+    }
+
+    .btn {
+        height: 50px;
+    }
+
+    .ftr__col a,
+    .menu__socials a,
+    .hero__cue,
+    .case__crumb,
+    .article__back,
+    .ftr__top {
+        align-items: center;
+        min-width: 26px;
+        min-height: 26px;
+        display: inline-flex;
+    }
+
+    .hero__stage {
+        padding-top: calc(var(--hdr) + 6px);
+        grid-template-rows: auto 1fr;
+        grid-template-columns: 1fr;
+        align-items: start;
+        gap: 22px;
+        padding-bottom: 80px;
+    }
+
+    .hero__slot {
+        height: auto;
+        min-height: 220px;
+    }
+
+    .hero__title {
+        margin-bottom: 16px;
+        font-size: clamp(46px, 13vw, 84px);
+    }
+
+    .hero__sub {
+        margin-bottom: 22px;
+    }
+
+    .hero__rail {
+        display: none;
+    }
+
+    .hero__hud {
+        top: calc(var(--hdr) + 4px);
+    }
+
+    .intro {
+        grid-template-columns: 1fr;
+    }
+
+    .intro__spark {
+        display: none;
+    }
+
+    .intro__stats {
+        flex-wrap: wrap;
+        gap: 22px;
+    }
+
+    .deal {
+        border-radius: 28px 28px 0 0;
+    }
+
+    .deal__stage {
+        padding: 80px 0;
+        position: static;
+    }
+
+    .deal__row {
+        grid-template-columns: 1fr;
+    }
+
+    .train__stage {
+        height: auto;
+        padding: 80px 0;
+        position: static;
+    }
+
+    .train__view {
+        scroll-snap-type: x mandatory;
+        scrollbar-width: none;
+        overflow-x: auto;
+    }
+
+    .train__view::-webkit-scrollbar {
+        display: none;
+    }
+
+    .train__card,
+    .train__all {
+        scroll-snap-align: center;
+        width: 80vw;
+    }
+
+    .train__bar {
+        display: none;
+    }
+
+    .proc__stage {
+        grid-template-columns: 1fr;
+        padding: 80px 0;
+        position: static;
+    }
+
+    .proc__visual {
+        max-width: 420px;
+        margin: 0 auto;
+    }
+
+    .latest__grid {
+        grid-template-columns: 1fr;
+        gap: 50px;
+    }
+
+    .values__grid,
+    .faq,
+    .case__cols,
+    .case__specs,
+    .case__pair,
+    .news__in,
+    .contact,
+    .article__more-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .award {
+        grid-template-columns: 70px 1fr;
+    }
+
+    .award span:nth-of-type(2),
+    .award__work,
+    .awards__float {
+        display: none;
+    }
+
+    .crafts {
+        grid-template-columns: 1fr;
+    }
+
+    .crafts__pics {
+        display: none;
+    }
+
+    .craft {
+        min-height: 0;
+    }
+
+    .craft__mob {
+        aspect-ratio: 4/3;
+        border-radius: var(--radius);
+        display: block;
+        overflow: hidden;
+    }
+
+    .craft__mob img {
+        object-fit: cover;
+        width: 100%;
+        height: 100%;
+    }
+
+    .craft__items,
+    .wgrid {
+        grid-template-columns: 1fr;
+    }
+
+    .wgrid__col--b {
+        padding-top: 0;
+    }
+
+    .wgrid__col {
+        gap: 50px;
+    }
+
+    .post-card--big {
+        grid-template-columns: 1fr;
+    }
+
+    .post-card--big .post-card__pic {
+        grid-row: auto;
+    }
+
+    .jgrid__rest,
+    .case__results {
+        grid-template-columns: 1fr;
+    }
+
+    .contact__form,
+    .contact__done {
+        position: static;
+    }
+
+    .field-row,
+    .contact__info {
+        grid-template-columns: 1fr;
+    }
+
+    .wide__frame {
+        height: 60svh;
+    }
+}
+
+@media (width <= 820px) and (width >= 560px) {
+    .deal__row {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (width <= 560px) {
+    .ftr__grid {
+        grid-template-columns: 1fr;
+    }
+
+    .team__grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 14px;
+        padding: 8px 0 24px;
+    }
+
+    .team__note {
+        padding-top: 20px;
+    }
+
+    .member figcaption b {
+        font-size: 18px;
+    }
+
+    .plans {
+        border-radius: 28px 28px 0 0;
+    }
+
+    .plans__controls {
+        align-items: stretch;
+    }
+
+    .plans__tab {
+        height: 40px;
+        padding: 0 14px;
+        font-size: 13px;
+    }
+
+    .plans__mode {
+        border-radius: 22px;
+        width: 100%;
+    }
+
+    .plans__mode-btn {
+        flex: 1;
+        justify-content: center;
+        padding: 6px 12px;
+        height: auto;
+        min-height: 36px;
+    }
+
+    .plan--hot .plan__body h3 {
+        padding-right: 0;
+        padding-top: 34px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .grain {
+        animation: none;
+    }
+
+    *,
+    :before,
+    :after {
+        transition-duration: 0.01ms !important;
+    }
+
+    html.js .reveal__shutter {
+        transform: scaleY(0);
+    }
+}
+
+@media (prefers-contrast: more) {
+    :root {
+        --muted: #3d3a35;
+        --muted-d: #d6d2ca;
+        --line: #0d0e1266;
+        --line-d: #f3efe873;
+        --cobalt: #1a36d9;
+    }
+
+    .grain {
+        display: none;
+    }
+
+    .hdr.is-scrolled .hdr__in {
+        background: var(--bone);
+    }
+
+    .hdr.is-dark.is-scrolled .hdr__in {
+        background: var(--ink);
+    }
+
+    .reveal__pill,
+    .pcard__tag,
+    .crafts__count {
+        background: var(--ink);
+        -webkit-backdrop-filter: none;
+        backdrop-filter: none;
+    }
+
+    .proc__step {
+        opacity: 1;
+    }
+}
+
+@media (forced-colors: active) {
+    .grain,
+    .cursor-dot,
+    .cursor-ring,
+    .hero__shade,
+    .cta__glow,
+    .proc__halo {
+        display: none !important;
+    }
+
+    html.has-cursor,
+    html.has-cursor a,
+    html.has-cursor button {
+        cursor: auto;
+    }
+
+    .btn,
+    .chipbtn,
+    .round,
+    .play__disc,
+    .faq__plus,
+    .menu__close,
+    .ftr__social {
+        forced-color-adjust: none;
+        color: buttontext;
+        background: buttonface;
+        border: 1px solid buttontext;
+    }
+
+    .chipbtn.is-on {
+        color: highlighttext;
+        background: highlight;
+    }
+
+    .eyebrow__bar,
+    .nav__bar,
+    .train__bar i,
+    .proc__line i,
+    .loader__fill,
+    .article__progress {
+        background: highlight;
+    }
+
+    .proc__step {
+        opacity: 1;
+    }
+
+    .hdr__in,
+    .menu,
+    .curtain,
+    .loader,
+    img.is-missing {
+        border: 1px solid canvastext;
+    }
+}

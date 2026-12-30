@@ -1,0 +1,56 @@
+/*! Duno — Custom Software Engineering Studio design tokens */
+@font-face {
+  font-family: "Bricolage Grotesque";
+  src: url("/assets/fonts/bricolage-grotesque/bricolage-grotesque-latin-var.woff2") format("woff2");
+  font-weight: 200 800;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Hanken Grotesk";
+  src: url("/assets/fonts/hanken-grotesk/hanken-grotesk-latin.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Instrument Serif";
+  src: url("/assets/fonts/instrument-serif/instrument-serif-italic-latin.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+:root {
+  --bone: #eeeae3;
+  --bone-2: #e5e0d6;
+  --paper: #f6f3ee;
+  --ink: #0d0e12;
+  --ink-2: #16181f;
+  --ink-3: #22252e;
+  --cream: #f3efe8;
+  --cobalt: #2b4dff;
+  --cobalt-deep: #1d38d6;
+  --cobalt-soft: #2b4dff24;
+  --muted: #625e57;
+  --muted-d: #a19e97;
+  --line: #0d0e1221;
+  --line-d: #f3efe824;
+  --f-display: "Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif;
+  --f-body: "Hanken Grotesk", "Helvetica Neue", Arial, sans-serif;
+  --f-serif: "Instrument Serif", Georgia, serif;
+  --fs-xs: 12.5px;
+  --fs-sm: 14px;
+  --fs-base: 16px;
+  --fs-lead: clamp(17px, 1.2vw, 21px);
+  --fs-h3: clamp(21px, 1.65vw, 30px);
+  --fs-h2: clamp(38px, 4.6vw, 84px);
+  --fs-h1: clamp(50px, 7.2vw, 136px);
+  --fs-hero: clamp(54px, 7.6vw, 148px);
+  --gutter: clamp(20px, 3.6vw, 72px);
+  --max: 1760px;
+  --radius: 22px;
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.87, 0, 0.13, 1);
+  --hdr: 88px;
+}
